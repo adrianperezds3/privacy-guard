@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 340px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  color: #1f2937;
+  background: #ffffff;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+}
+.popup-logo { font-size: 20px; }
+.popup-header h1 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#popup-content {
+  padding: 12px 14px;
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.popup-loading,
+.popup-empty {
+  text-align: center;
+  color: #6b7280;
+  padding: 20px 0;
+}
+
+.popup-site {
+  font-weight: 600;
+  word-break: break-all;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.popup-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.popup-badge {
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.b-ok      { background: #d1fae5; color: #065f46; }
+.b-danger  { background: #fee2e2; color: #991b1b; }
+.b-bajo    { background: #d1fae5; color: #065f46; }
+.b-medio   { background: #fef3c7; color: #92400e; }
+.b-alto    { background: #fee2e2; color: #991b1b; }
+.b-neutral { background: #f3f4f6; color: #374151; }
+
+.popup-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.popup-stat {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 8px;
+  text-align: center;
+}
+.popup-stat-num {
+  font-size: 18px;
+  font-weight: 700;
+  color: #4f46e5;
+}
+.popup-stat-lbl {
+  font-size: 10.5px;
+  color: #6b7280;
+}
+
+.popup-summary {
+  padding: 9px 10px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  border-left: 3px solid;
+  margin-bottom: 10px;
+}
+.popup-summary.bajo  { background: #ecfdf5; border-color: #10b981; }
+.popup-summary.medio { background: #fffbeb; border-color: #f59e0b; }
+.popup-summary.alto  { background: #fef2f2; border-color: #ef4444; }
+
+.popup-warnings {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.popup-warnings li {
+  padding: 6px 8px;
+  border-left: 3px solid #d1d5db;
+  background: #f9fafb;
+  margin-bottom: 4px;
+  border-radius: 4px;
+  font-size: 12.5px;
+}
+.popup-warnings li.alto  { border-left-color: #ef4444; }
+.popup-warnings li.medio { border-left-color: #f59e0b; }
+.popup-warnings li.bajo  { border-left-color: #10b981; }
+.popup-warning-title { font-weight: 600; }
+
+.popup-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 14px;
+  border-top: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+.popup-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+.popup-btn-primary {
+  background: #4f46e5;
+  color: white;
+}
+.popup-btn-primary:hover { background: #4338ca; }
+.popup-btn-secondary {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+.popup-btn-secondary:hover { background: #d1d5db; }
