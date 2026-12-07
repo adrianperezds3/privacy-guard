@@ -6,6 +6,15 @@ cláusulas peligrosas en los términos y condiciones / políticas de privacidad.
 
 Proyecto de investigación aplicada — Taller de Investigación II, Ing. Sistemas Computacionales.
 
+![Privacy Guard analizando una tienda en línea de prueba](docs/captura.webp)
+
+## Instalación
+
+1. Descarga este repositorio (**Code → Download ZIP**) y descomprímelo.
+2. En Chrome abre `chrome://extensions` y activa el **Modo de desarrollador**.
+3. Da clic en **Cargar descomprimida** y elige la carpeta del proyecto.
+4. Abre cualquier sitio: el panel aparece a la derecha; también puedes abrirlo desde el ícono de la extensión.
+
 ---
 
 ## ✨ Funcionalidades
